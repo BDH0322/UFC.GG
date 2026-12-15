@@ -128,7 +128,7 @@ flowchart LR
 * 감성 분석 모델의 정확도는 별도로 검증하지 않았으며, 트래픽 중심 보조 지표로 가중치를 낮게 반영
  </details>
 ---
-## 🚀 실행 방법
+<summary><b>🚀 실행 방법</b></summary>
  <details> 
 **환경:** Java 17, Spring Boot, Oracle 19c, Python 3.12
  
