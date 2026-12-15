@@ -44,8 +44,8 @@ UFC.GG는 국내에서 상대적으로 접근성이 낮은 UFC 데이터를 게�
 
 | 이름 | 역할 | 연락처 / 링크 |
 | :--- | :--- | :--- |
-| **원지헌** (조장) | *(담당 기능·역할 기입)* | `chdh1313@gmail.com` · [GitHub](https://github.com/wonjiheon) |
-| **백동현** | *(담당 기능·역할 기입)* | `010-3061-6963` · `ehdtjr1578@gmail.com` · [GitHub](https://github.com/BDH0322) |
+| **원지헌** (조장) | *프로젝트 총괄, 딥러닝/NLP 경기 예측, 선수 랭킹 페이지 * | `chdh1313@gmail.com` · [GitHub](https://github.com/wonjiheon) |
+| **백동현** | *Spring Boot 커뮤니티 백엔드 및 통합검색, 어드민 기능 구현, 트렌드 통계, Python 프로세스 연동/성능 개선* | `010-3061-6963` · `ehdtjr1578@gmail.com` · [GitHub](https://github.com/BDH0322) |
 
 ---
 
