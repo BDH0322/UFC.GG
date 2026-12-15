@@ -27,8 +27,7 @@ UFC.GG는 국내에서 상대적으로 접근성이 낮은 UFC 데이터를 게�
  
 | 메인 | 통합 검색 |
 | :---: | :---: |
-| <img alt="UFC.GG 메인" src="https://github.com/user-attachments/assets/cfd79270-e61e-4e78-b817-234615a742cb" /> | <img alt="UFC.GG 통합검색" src="https://github.com/user-attachments/assets/ffafe5f5-96c5-4bbd-a39a-29d3cd8975a1" />
- |
+| <img alt="UFC.GG 메인" src="https://github.com/user-attachments/assets/cfd79270-e61e-4e78-b817-234615a742cb" /> | <img alt="UFC.GG 통합검색" src="https://github.com/user-attachments/assets/ffafe5f5-96c5-4bbd-a39a-29d3cd8975a1" /> |
  
 | 커뮤니티 | 트렌드 |
 | :---: | :---: |
