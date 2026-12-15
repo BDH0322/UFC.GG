@@ -63,9 +63,9 @@ UFC.GG는 국내에서 상대적으로 접근성이 낮은 UFC 데이터를 게�
 * **회원 / 관리자:** 로그인·회원가입, 관리자 구분 컬럼 기반 권한 분리
  
 ---
- <details>
-<summary>## 🧩 아키텍처 (트렌드 페이지)</summary>
- 
+<summary><b>🧩 아키텍처 (트렌드 페이지)</b></summary>
+
+ <details> 
 ```mermaid
 flowchart LR
     A["Java 서비스 계층<br/>DB 조회 · JSON 직렬화"] -->|"JSON 1회 전달 (stdin)"| B["Python 스크립트<br/>pandas로 3개 지표 동시 계산<br/>랜덤 3명 샘플링"]
@@ -75,9 +75,11 @@ flowchart LR
  </details>
 ---
  
-## 🗂️ ERD
-
+ <summary><b>🗂️ ERD</b></summary>
+ 
+<details>
  [<img width="100%" alt="UFC.GG ERD" src="https://github.com/user-attachments/assets/419189d9-b850-4ffd-bee1-29ad5126c3b2" />](https://github.com/user-attachments/assets/419189d9-b850-4ffd-bee1-29ad5126c3b2)
+ </details>
  
 ---
  
@@ -121,7 +123,7 @@ flowchart LR
 | **얻은 점** | 검색 로그 등 서비스 내부 데이터를 미리 쌓아 두면 "주간 인기 검색 선수" 같은 콘텐츠로 활용 가능 |
  </details>
 ---
-## ⚠️ 한계 및 향후 계획
+<summary><b>⚠️ 한계 및 향후 계획</b></summary>
  <details> 
 * 실시간 갱신 미지원 (수집 데이터를 동결하여 사용)
 * 트렌드 페이지: 배치로 사전 계산 및 캐싱 도입, Python 상주 서버 분리 검토
@@ -159,7 +161,7 @@ flowchart LR
    ※ 모델 파일 위치는 `C:\project`이며, 다른 경로를 쓰면 코드에서 수정해 주세요.
  </details>
 ---
-## 📄 알림
+<summary><b>📄 알림</b></summary>
  <details> 
 * 본 프로젝트는 UFC와 무관한 **비공식 학습·포트폴리오용** 프로젝트입니다.
 * 선수 정보는 공개된 웹 자료(UFC 공식 랭킹, UFC Stats 등)를 참고해 학습 목적으로 수집·가공했습니다.
