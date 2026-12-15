@@ -25,21 +25,19 @@ UFC.GG는 국내에서 상대적으로 접근성이 낮은 UFC 데이터를 게�
  
 ## 🖼️ 화면
  
-<!--
-이미지를 docs/images/ 에 올린 뒤 아래 주석을 풀어서 사용하세요.
- 
 | 메인 | 통합 검색 |
 | :---: | :---: |
-| ![메인](docs/images/main.png) | ![통합 검색](docs/images/search.png) |
+| <img alt="UFC.GG 메인" src="https://github.com/user-attachments/assets/cfd79270-e61e-4e78-b817-234615a742cb" /> | <img alt="UFC.GG 통합검색" src="https://github.com/user-attachments/assets/ffafe5f5-96c5-4bbd-a39a-29d3cd8975a1" />
+ |
  
 | 커뮤니티 | 트렌드 |
 | :---: | :---: |
-| ![커뮤니티](docs/images/community.png) | ![트렌드](docs/images/trend.png) |
+| <img alt="UFC.GG 커뮤니티" src="https://github.com/user-attachments/assets/af6cd737-51d1-4deb-84a2-945ed2336bd6" /> | <img alt="UFC.GG 트렌드" src="https://github.com/user-attachments/assets/f53d32bd-95f6-4cf3-8da9-8d7ecbbfa891" /> |
+
  
 | 딥러닝 가상매치 | 승자 예측 투표 |
 | :---: | :---: |
-| ![가상매치](docs/images/match.png) | ![투표](docs/images/vote.png) |
--->
+| <img alt="UFC.GG 딥러닝" src="https://github.com/user-attachments/assets/ac0dcb66-51f6-4ecc-a29d-616e2f447bae" /> | <img alt="UFC.GG 가상매치" src="https://github.com/user-attachments/assets/a8030ecb-eeee-4c88-832c-a0277d52aebb" /> |
  
 ---
  
