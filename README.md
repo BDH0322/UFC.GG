@@ -151,12 +151,15 @@ docs/images/erd.png 를 올린 뒤 아래 주석을 풀어서 사용하세요.
    최초 1회는 `ddl-auto=update`로 실행하면 테이블이 생성됩니다.
 
 2-1. savedb.py를 1회 실행해주세요.
-  UFC_ALL_FIGHTERS_FOR_DB 엑셀 파일에 있는 선수들의 정보가 테이블에 들어갑니다.
+     UFC_ALL_FIGHTERS_FOR_DB 엑셀 파일에 있는 선수들의 정보가 테이블에 들어갑니다.
+  
 <img width="1349" height="837" alt="파일목록(2)" src="https://github.com/user-attachments/assets/97041397-af3c-42eb-b016-c8173236f7f0" />
+
 <img width="591" height="596" alt="DB엑셀삽입" src="https://github.com/user-attachments/assets/03075501-34ef-43e6-95fd-fd7fbb563a09" />
 
 2-2. UPDATE FIGHTER.txt 파일의 SQL문을 1회 실행해주세요.
-  선수들의 이미지 파일이 FIGHTER 테이블에 저장됩니다.
+     선수들의 이미지 파일이 FIGHTER 테이블에 저장됩니다.
+  
 <img width="1232" height="729" alt="DB사진삽입" src="https://github.com/user-attachments/assets/5e344d95-e571-4118-b6f9-fcd79a050394" />
   
 4. Python 환경: pip install -r requirements.txt
