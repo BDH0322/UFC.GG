@@ -147,24 +147,22 @@ docs/images/erd.png 를 올린 뒤 아래 주석을 풀어서 사용하세요.
    ```bash
    git clone https://github.com/BDH0322/UFC.GG.git
    ```
-2. Oracle 설정: Oracle 설정: `src/main/resources/application.properties`에서 url, username, password, driver를 본인 환경에 맞게 설정해 주세요.
-   최초 1회는 `ddl-auto=update`로 실행하면 테이블이 생성됩니다.
+2. Oracle 설정: Oracle 설정: `src/main/resources/application.properties`를 따라주세요.
+spring.datasource.driver-class-name=oracle.jdbc.OracleDriver
+spring.datasource.url=jdbc:oracle:thin:@localhost:1521/orclpdb
+spring.datasource.username=project
+spring.datasource.password=1234
+**최초 1회는 `ddl-auto=update`로 실행하면 테이블이 생성됩니다.**
 
-2-1. savedb.py를 1회 실행해주세요.
-     UFC_ALL_FIGHTERS_FOR_DB 엑셀 파일에 있는 선수들의 정보가 테이블에 들어갑니다.
-  
-<img width="1349" height="837" alt="파일목록(2)" src="https://github.com/user-attachments/assets/97041397-af3c-42eb-b016-c8173236f7f0" />
-
-<img width="591" height="596" alt="DB엑셀삽입" src="https://github.com/user-attachments/assets/03075501-34ef-43e6-95fd-fd7fbb563a09" />
-
-2-2. UPDATE FIGHTER.txt 파일의 SQL문을 1회 실행해주세요.
-     선수들의 이미지 파일이 FIGHTER 테이블에 저장됩니다.
-  
-<img width="1232" height="729" alt="DB사진삽입" src="https://github.com/user-attachments/assets/5e344d95-e571-4118-b6f9-fcd79a050394" />
-  
-4. Python 환경: pip install -r requirements.txt
-5. 모델 파일 위치: 본인 경로로 수정
-6. 애플리케이션 실행: Gradle
+4. 선수 데이터 적재 (각 1회)
+   - `savedb.py` 실행 → 엑셀의 선수 정보가 테이블에 저장
+   - <img width="1349" height="837" alt="파일목록(2)" src="https://github.com/user-attachments/assets/97041397-af3c-42eb-b016-c8173236f7f0" />
+   - <img width="591" height="596" alt="DB엑셀삽입" src="https://github.com/user-attachments/assets/03075501-34ef-43e6-95fd-fd7fbb563a09" />
+   - `UPDATE FIGHTER` SQL 실행 → 선수 이미지 저장
+   - <img width="1232" height="729" alt="DB사진삽입" src="https://github.com/user-attachments/assets/5e344d95-e571-4118-b6f9-fcd79a050394" />
+5. Python 환경: pip install -r requirements.txt
+6. 모델 파일 위치: C:\project
+7. 애플리케이션 실행: Gradle
  
 ---
  
