@@ -132,19 +132,21 @@ flowchart LR
  
 ## 🚀 실행 방법
  
-> 아래 항목은 본인 환경에 맞게 작성해 주세요. (작성 후 이 안내 문구는 삭제)
- 
 **환경:** Java 17, Spring Boot, Oracle 19c, Python 3.12
  
 1. 저장소 클론
    ```bash
    git clone https://github.com/BDH0322/UFC.GG.git
    ```
-2. Oracle 설정: Oracle 설정: `src/main/resources/application.properties`를 따라주세요.
-spring.datasource.driver-class-name=oracle.jdbc.OracleDriver
-spring.datasource.url=jdbc:oracle:thin:@localhost:1521/orclpdb
-spring.datasource.username=project
-spring.datasource.password=1234
+2. Python 환경: pip install -r requirements.txt
+
+3. Oracle 설정: `src/main/resources/application.properties`를 따라주세요.
+```properties
+   spring.datasource.driver-class-name=oracle.jdbc.OracleDriver
+   spring.datasource.url=jdbc:oracle:thin:@localhost:1521/orclpdb
+   spring.datasource.username=project
+   spring.datasource.password=1234
+   ```
 **최초 1회는 `ddl-auto=update`로 실행하면 테이블이 생성됩니다.**
 
 4. 선수 데이터 적재 (각 1회)
@@ -153,9 +155,10 @@ spring.datasource.password=1234
    - <img width="591" height="596" alt="DB엑셀삽입" src="https://github.com/user-attachments/assets/03075501-34ef-43e6-95fd-fd7fbb563a09" />
    - `UPDATE FIGHTER` SQL 실행 → 선수 이미지 저장
    - <img width="1232" height="729" alt="DB사진삽입" src="https://github.com/user-attachments/assets/5e344d95-e571-4118-b6f9-fcd79a050394" />
-5. Python 환경: pip install -r requirements.txt
-6. 모델 파일 위치: C:\project
-7. 애플리케이션 실행: Gradle
+5. 모델 파일 위치: C:\project
+6. 애플리케이션 실행: 빌드도구는 Gradle로 맞춰주시고 주소는 http://localhost:1009 접속
+7. 딥러닝 예측 (선택): `ufc_data_springboot` 실행 상태에서 `totalPredict`를 실행하면 투표 + 딥러닝 예측 결과를 볼 수 있습니다.
+   ※ 모델 파일 위치는 `C:\project`이며, 다른 경로를 쓰면 코드에서 수정해 주세요.
  
 ---
  
