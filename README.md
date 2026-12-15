@@ -79,12 +79,8 @@ flowchart LR
 ---
  
 ## 🗂️ ERD
- 
-<!--
-docs/images/erd.png 를 올린 뒤 아래 주석을 풀어서 사용하세요.
- 
-![ERD](docs/images/erd.png)
--->
+
+ [<img width="100%" alt="UFC.GG ERD" src="https://github.com/user-attachments/assets/419189d9-b850-4ffd-bee1-29ad5126c3b2" />](https://github.com/user-attachments/assets/419189d9-b850-4ffd-bee1-29ad5126c3b2)
  
 ---
  
