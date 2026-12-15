@@ -14,6 +14,12 @@ UFC.GG는 국내에서 상대적으로 접근성이 낮은 UFC 데이터를 게�
 
 ---
 
+## 🎬 프로젝트 시연 영상
+
+[![UFC.GG 시연 영상](https://img.youtube.com/vi/_SOCpCNQSe8/0.jpg)](https://youtu.be/_SOCpCNQSe8)
+
+---
+
 ## 🛠️ 기술 스택
 
 | 구분 | 기술 / 도구 |
