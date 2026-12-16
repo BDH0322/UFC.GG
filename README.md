@@ -170,7 +170,7 @@ flowchart LR
 
 5. 애플리케이션 실행: `./gradlew bootRun` 후 http://localhost:1009 접속
 
-6. 딥러닝 예측 (선택): `ufc_data_springboot` 실행 상태에서 `totalPredict`를 실행하면 투표 + 딥러닝 예측 결과를 볼 수 있습니다.
+6. 딥러닝 예측 (선택): `ufc_data_springboot`를 먼저 실행하면 투표와 딥러닝 예측 결과를 볼 수 있습니다.
    ※ 모델 파일 위치는 `C:\project`이며, 다른 경로를 쓰면 코드에서 수정해 주세요.
 
 </details>
