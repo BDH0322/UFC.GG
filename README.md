@@ -164,13 +164,13 @@ flowchart LR
      <img width="60%" alt="파일 목록" src="https://github.com/user-attachments/assets/97041397-af3c-42eb-b016-c8173236f7f0" />
      <img width="35%" alt="DB 엑셀 삽입" src="https://github.com/user-attachments/assets/03075501-34ef-43e6-95fd-fd7fbb563a09" />
 
-   - `UPDATE FIGHTER` SQL 실행 → 선수 이미지 저장
+   - `UPDATE FIGHTER.txt` SQL 실행 → 선수 이미지 저장
 
      <img width="60%" alt="DB 사진 삽입" src="https://github.com/user-attachments/assets/5e344d95-e571-4118-b6f9-fcd79a050394" />
 
 5. 애플리케이션 실행: `./gradlew bootRun` 후 http://localhost:1009 접속
 
-6. 딥러닝 예측 (선택): `ufc_data_springboot`를 먼저 실행하면 투표와 딥러닝 예측 결과를 볼 수 있습니다.
+6. 딥러닝 예측 (선택): `ufc_data_springboot.py`를 먼저 실행하면 투표와 딥러닝 예측 결과를 볼 수 있습니다.
    ※ 모델 파일 위치는 `C:\project`이며, 다른 경로를 쓰면 코드에서 수정해 주세요.
 
 </details>
