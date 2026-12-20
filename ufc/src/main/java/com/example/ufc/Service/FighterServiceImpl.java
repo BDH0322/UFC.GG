@@ -288,41 +288,28 @@ public class FighterServiceImpl implements FighterService {
 
     @Override
     public Map<String, Object> metadata() {
-        List<FighterEntity> champions = fighterRepository.champions(); // 여섯 챔피언들의 정보
+        List<FighterEntity> champions = fighterRepository.champions();
         if (champions == null || champions.isEmpty()) return null;
 
-        double StrAcc = champions.stream().mapToDouble(FighterEntity::getStrAcc).average().orElse(0); // 경기 당 타격 정확도 평균
-        double TdAvg = champions.stream().mapToDouble(FighterEntity::getTdAvg).average().orElse(0); // 경기 당 테이크다운 횟수
-        double SubAvg = champions.stream().mapToDouble(FighterEntity::getSubAvg).average().orElse(0); // 경기 당 서브미션 횟수
+        double avgStr = champions.stream().mapToDouble(FighterEntity::getStrAcc).average().orElse(0);
+        double avgTd = champions.stream().mapToDouble(FighterEntity::getTdAvg).average().orElse(0);
+        double avgSub = champions.stream().mapToDouble(FighterEntity::getSubAvg).average().orElse(0);
+        double avgGrappling = (avgTd * 10) + (avgSub * 20);
 
-        // 랜덤 챔피언(새로고침)
-        Collections.shuffle(champions);
-        FighterEntity champ = champions.get(0);
+        List<FighterEntity> shuffled = new ArrayList<>(champions);
+        Collections.shuffle(shuffled);
+        FighterEntity champ = shuffled.get(0);
 
-        // 1. 개인 점수
-        double Striking = champ.getStrAcc(); // (정확도 * 볼륨)
-        double Grappling = (champ.getTdAvg() * 10) + (champ.getSubAvg() * 20); // (테이크다운 + 서브미션 가중치), 통계적으로 서브미션은 경기 종료 직결도가 높으므로 테이크다운보다 높게 평가합니다. (UFC 통계 분석가들은 보통 서브미션 시도에 2~3배의 가중치를 둡니다.)
+        double champStr = champ.getStrAcc();
+        double champGrappling = (champ.getTdAvg() * 10) + (champ.getSubAvg() * 20);
 
-        // 2. 평균 점수
-        double totalStriking = StrAcc;
-        double totalGrappling = (TdAvg * 10) + (SubAvg * 20);
-
-        // 3. 결과 반환
         Map<String, Object> meta = new HashMap<>();
         meta.put("champ", champ);
-        meta.put("StrAcc", Math.round(StrAcc));
-
-        // 챔피언 1명 평균
-        meta.put("Striking", Math.round(champ.getStrAcc() * 10) / 10.0);
-        meta.put("Grappling", Math.round(((champ.getTdAvg() * 10) + (champ.getSubAvg() * 20)) * 10) / 10.0);
-
-        // 챔피언 Total 평균
-        meta.put("StrikingAvg", Math.round(totalStriking * 10) / 10.0);
-        meta.put("GrapplingAvg", Math.round(totalGrappling * 10) / 10.0);
-
-        // 최종 비교 (단위를 맞춘 후 비교, 목표: 40~60점대)
-        meta.put("metaTitle", (Grappling > Striking) ? "그래플링 & 서브미션 메타" : "정밀 타격 & 운영 메타");
-
+        meta.put("Striking", Math.round(champStr * 10) / 10.0);
+        meta.put("Grappling", Math.round(champGrappling * 10) / 10.0);
+        meta.put("StrikingAvg", Math.round(avgStr * 10) / 10.0);
+        meta.put("GrapplingAvg", Math.round(avgGrappling * 10) / 10.0);
+        meta.put("metaTitle", (champGrappling > champStr) ? "그래플링 & 서브미션 메타" : "정밀 타격 & 운영 메타");
         return meta;
     }
 

@@ -7,7 +7,7 @@ import java.time.LocalDate;
 
 @Getter
 @Setter
-public class FighterDTO {
+public class    FighterDTO {
 
     // 1. 기본 정보
     private String name;

@@ -56,18 +56,6 @@ public class FrontController {
         return "main";
     }
 
-//    @GetMapping({"/trend"})
-//    public java.lang.String trend(HttpServletRequest request, Model model)
-//    {
-//        String requestUri = request.getRequestURI();
-//
-//        // 2. 이 경로를 'currentUri'라는 이름으로 Thymeleaf에 전달합니다.
-//        model.addAttribute("currentUri", requestUri);
-//
-//        return "trend/trend";
-//    }
-
-
     @GetMapping({"/predictAI"})
     public java.lang.String predictAI(HttpServletRequest request, Model model)
     {

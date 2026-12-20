@@ -97,7 +97,7 @@
             </div>
 
             <div class="btn-group">
-                <button type="button" class="btn-cancel" th:onclick="|location.href='vote/${vote.boardNum}'|">취소</button>
+                <button type="button" class="btn-cancel" th:onclick="|location.href='@{/vote/{id}(id=${vote.boardNum})}'|">취소</button>
                 <button type="submit" class="btn-submit" style="background-color: #ffc107; color: #000;">수정 완료</button>
                 <a th:href="@{'/vote/voteDelete/' + ${vote.boardNum}}"
                    class="btn-delete-link"

@@ -17,7 +17,7 @@ public class NlpBatch {
     @Autowired
     NlpService nlpService;
 
-    @Scheduled(fixedDelay = 1000*10) // 1000 × 60 × 30 = 1800초 = 30분
+    @Scheduled(fixedDelay = 1000*10) // 1000 × 60 × 30 = 1800초 = 30분, 현재는 테스트를 위해 30초로 설정
     public void run(){
         LocalDateTime time = LocalDateTime.now().minusMinutes(30);
 

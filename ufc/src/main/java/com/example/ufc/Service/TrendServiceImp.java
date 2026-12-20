@@ -81,8 +81,8 @@ public class TrendServiceImp implements TrendService {
             processBuilder.environment().put("PYTHONIOENCODING", "UTF-8");
             Process process = processBuilder.start(); // 프로세스 시작
 
-            StringBuilder errorBuilder = new StringBuilder();
-            StringBuilder outputBuilder = new StringBuilder();
+            StringBuilder errorBuilder = new StringBuilder(); // stderr
+            StringBuilder outputBuilder = new StringBuilder(); // stdout
 
             Thread errorThread = new Thread(() -> {
                 try (BufferedReader errorReader = new BufferedReader(
